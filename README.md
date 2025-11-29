@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Manuel Vélez 👋
 
-<!--
-**manv3lez/manv3lez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Featured Project: Job Hunter Agent
 
-Here are some ideas to get you started:
+**Multi-Agent AI System for Comprehensive Job Hunting** | [View Project →](https://github.com/manv3lez/adk-samples/tree/main/python/agents/job-hunter-agent)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)](https://www.python.org/)
+[![Google ADK](https://img.shields.io/badge/Google-ADK-4285F4?logo=google)](https://github.com/google/adk-samples)
+
+Built on Google's Agent Development Kit with 5 specialized AI agents for career guidance, job search, ATS-optimized applications, interview prep, and career strategy.
+
+**Contributing to**: [google/adk-samples](https://github.com/google/adk-samples) (Pull Request pending)
+
+---
+
+💼 AI/ML Engineer | 🤖 Multi-Agent Systems | ☁️ Cloud Architecture
