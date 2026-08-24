@@ -13,8 +13,6 @@ AI/ML engineer. I build matching engines and multi-agent systems that put idle c
 
 Built on Google's Agent Development Kit with 5 specialized AI agents for career guidance, job search, ATS-optimized applications, interview prep, and career strategy.
 
-**Contributing to**: [google/adk-samples](https://github.com/google/adk-samples)
-
 ## 🔭 Other things I've built
 
 - **[Voxa](https://tryvoxa.netlify.app/)** — real-time phoneme-level pronunciation feedback for language learners
